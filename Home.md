@@ -9,7 +9,7 @@ List of the minimum viable product's needed for completion as well as some bonus
 ## [User Stories]
 (Input something here)
 
-## [Database Schema]
+## [Database Schema](https://github.com/zanehamadi/Party-Lure/wiki/Database-Schema)
 
 Schema for how the database is structured.
 
