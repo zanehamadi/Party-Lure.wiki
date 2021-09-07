@@ -17,6 +17,6 @@ Schema for how the database is structured.
 
 Api routes that return JSON and will be used by the front end routes to access the backend database.
 
-## [Frontend Routes]
+## [Frontend Routes](https://github.com/zanehamadi/Party-Lure/wiki/Frontend-Routes)
 
 Routes that return an interactable page that users can access.
