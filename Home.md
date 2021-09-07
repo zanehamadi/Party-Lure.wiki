@@ -1,6 +1,6 @@
 # Welcome to the [Party Lure] wiki!
 
-Party Lure is a social media app that allows users to find and make groups of like minded individuals to band together and complete activities together in the fictional but popular aquatic based mmo, "Ocean Story: Beyond the Depths".
+Party Lure is a social media app that allows users to find and make groups of like minded individuals to band together and complete activities together in the fictional but popular aquatic based mmo, "Abyss Adventures".
 
 ## [Feature List]
 
