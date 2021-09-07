@@ -17,3 +17,7 @@ Api routes that return JSON and will be used by the front end routes to access t
 ## [Frontend Routes]
 
 Routes that return an interactable page that users can access.
+
+
+## [User Stories]
+
