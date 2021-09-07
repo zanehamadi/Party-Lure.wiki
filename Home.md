@@ -1,0 +1,19 @@
+# Welcome to the [Party Lure] wiki!
+
+Party Lure is a social media app that allows users to find and make groups of like minded individuals to band together and complete activities together in the fictional but popular aquatic based mmo, "Ocean Story: Beyond the Depths".
+
+## [Feature List]
+
+List of the minimum viable product's needed for completion as well as some bonus features.
+
+## [Database Schema]
+
+Schema for how the database is structured.
+
+## [Api Documentation]
+
+Api routes that return JSON and will be used by the front end routes to access the backend database.
+
+## [Frontend Routes]
+
+Routes that return an interactable page that users can access.
