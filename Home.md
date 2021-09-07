@@ -6,7 +6,7 @@ Party Lure is a social media app that allows users to find and make groups of li
 
 List of the minimum viable product's needed for completion as well as some bonus features.
 
-## [User Stories]
+## [User Stories](https://github.com/zanehamadi/Party-Lure/wiki/User-Stories)
 (Input something here)
 
 ## [Database Schema](https://github.com/zanehamadi/Party-Lure/wiki/Database-Schema)
