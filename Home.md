@@ -13,7 +13,7 @@ List of the minimum viable product's needed for completion as well as some bonus
 
 Schema for how the database is structured.
 
-## [Api Documentation]
+## [Api Documentation](https://github.com/zanehamadi/Party-Lure/wiki/Api-Documentation)
 
 Api routes that return JSON and will be used by the front end routes to access the backend database.
 
