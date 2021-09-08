@@ -1,7 +1,8 @@
 # User Navigation
 
-___________Get /___________
-___________> Navigates the user to the Home page.___________
+Get /
+> Navigates the user to the Home page.
+_Dependent on stylistic design_
 
 Get /signup
 > Navigates the user to the Signup page.
