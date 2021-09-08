@@ -2,7 +2,7 @@
 
 Get /
 > Navigates the user to the Home page.
-_Dependent on stylistic design_
+_Dependent on stylistic design: Idea is to have a most active posts displayed on home and a link for new users to register._
 
 Get /signup
 > Navigates the user to the Signup page.
@@ -11,15 +11,15 @@ Get /Login
 > Navigates the user to the Login page.
 
 Get /user/:id
-> Navigates the user to a specific users profile page which contains their role, job, as well as other information.
+> Navigates the user to a specific users profile page which contains their role, job, as well as other information such as parties currently active.
 
-# Songs
+# Recruitment
 
-Get /breeds
-> Navigates the user to a Breed page (the genre of the barks/songs) which will allow users to listen to those songs
+Get /posts
+> Navigates the user to a page where they can view all posts that are currently recruiting for an activity. Possibly have them defaulted by newest to oldest/contrary?
 
-Get /users/:id
-> Navigates the user to a specifics users profile page which allows you to listen to songs they've uploaded as well as songs on their playlists.
+Get /post/:id
+> Navigates the user to a specific post where they can view the details in the description as well as comment and/or apply to join.
 
 
 
