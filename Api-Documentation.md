@@ -6,6 +6,14 @@ Post /
 Delete /
 > Logs a user out
 
+# Recruitment Posts
+
+Post /
+> Creates a post
+
+Delete /:id
+> Deletes a post
+
 # Comment
 
 Post /
