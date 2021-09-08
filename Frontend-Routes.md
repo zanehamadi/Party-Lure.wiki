@@ -21,5 +21,5 @@ Get /posts
 Get /post/:id
 > Navigates the user to a specific post where they can view the details in the description as well as comment and/or apply to join.
 
-
+_Subject to change upon further inspection_
 
