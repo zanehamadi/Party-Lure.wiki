@@ -1,1 +1,1 @@
-Gunna put some stuff in here later
+![Schema Image](https://raw.githubusercontent.com/zanehamadi/Party-Lure/main/visualization/Party-Lure-Database-Schema-1.png)
