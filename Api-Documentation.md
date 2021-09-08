@@ -22,5 +22,5 @@ Post /
 Delete /:id
 > Deletes a party
 
-
+_Subject to change upon further inspection_
 
