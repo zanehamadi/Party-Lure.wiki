@@ -1,5 +1,7 @@
 _subject to change as development continues_
 
+[State Info](https://github.com/zanehamadi/Party-Lure/wiki/State-Info)
+
 ```javascript
 {
     users: {
