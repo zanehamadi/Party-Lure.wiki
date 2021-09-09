@@ -23,4 +23,4 @@ Routes that return an interactable page that users can access.
 
 ## [State Shape](https://github.com/zanehamadi/Party-Lure/wiki/State-Shape)
 
-Routes that return an interactable page that users can access.
+Stored data of the app which can be accessed.
