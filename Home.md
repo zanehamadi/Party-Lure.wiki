@@ -21,6 +21,6 @@ Api routes that return JSON and will be used by the front end routes to access t
 
 Routes that return an interactable page that users can access.
 
-## [State Shape](https://github.com/zanehamadi/Party-Lure/wiki/Frontend-Routes)
+## [State Shape](https://github.com/zanehamadi/Party-Lure/wiki/State-Shape)
 
 Routes that return an interactable page that users can access.
