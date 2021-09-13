@@ -4,12 +4,6 @@ Get /
 > Navigates the user to the Home page.
 _Dependent on stylistic design: Idea is to have a most active posts displayed on home and a link for new users to register._
 
-Get /signup
-> Navigates the user to the Signup page.
-
-Get /Login
-> Navigates the user to the Login page.
-
 Get /user/:id
 > Navigates the user to a specific users profile page which contains their role, job, as well as other information such as parties currently active.
 
